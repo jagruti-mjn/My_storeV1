@@ -1,10 +1,8 @@
 package com.my_store.testcases;
 
-import static org.testng.Assert.assertEquals;
-
 import org.testng.Assert;
-import org.testng.annotations.Test;
 import org.testng.annotations.DataProvider;
+import org.testng.annotations.Test;
 
 import com.my_store.pageobject.LoginPage;
 import com.my_store.pageobject.RegisterPage;
