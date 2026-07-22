@@ -9,12 +9,44 @@
 <table>
 <tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
 <tr><th colspan="8">MyStore Suite</th></tr>
-<tr><td><a href="#t0">Signup and Registration Test</a></td><td class="num">3</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">79,441</td><td></td><td></td></tr>
+<tr><td><a href="#t0">Signup and Registration Test</a></td><td class="num">0</td><td class="num attn">2</td><td class="num">0</td><td class="num attn">1</td><td class="num">8,798</td><td></td><td></td></tr>
 </table>
-<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">MyStore Suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Signup and Registration Test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="3">com.my_store.testcases.TC_signup_test</td><td><a href="#m0">registerUser</a></td><td rowspan="1">1784729076770</td><td rowspan="1">61020</td></tr><tr class="passedeven"><td><a href="#m1">verifyLogin</a></td><td rowspan="1">1784729137796</td><td rowspan="1">2805</td></tr><tr class="passedeven"><td><a href="#m2">verifySignup</a></td><td rowspan="1">1784729069394</td><td rowspan="1">7368</td></tr></tbody>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">MyStore Suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Signup and Registration Test &#8212; failed</th></tr><tr class="failedeven"><td rowspan="1">com.my_store.testcases.TC_signup_test</td><td><a href="#m0">verifySignup</a></td><td rowspan="1">1784742051188</td><td rowspan="1">105</td></tr><tr><th colspan="4">Signup and Registration Test &#8212; skipped</th></tr><tr class="skippedeven"><td rowspan="2">com.my_store.testcases.TC_signup_test</td><td><a href="#m1">registerUser</a></td><td rowspan="1">1784742051308</td><td rowspan="1">0</td></tr><tr class="skippedeven"><td><a href="#m2">verifyLogin</a></td><td rowspan="1">1784742051314</td><td rowspan="1">0</td></tr></tbody>
 </table>
-<h2>Signup and Registration Test</h2><h3 id="m0">com.my_store.testcases.TC_signup_test#registerUser</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m1">com.my_store.testcases.TC_signup_test#verifyLogin</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m2">com.my_store.testcases.TC_signup_test#verifySignup</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>Signup and Registration Test</h2><h3 id="m0">com.my_store.testcases.TC_signup_test#verifySignup</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">org.openqa.selenium.NoSuchWindowException: no such window: target window already closed
+from unknown error: web view not found
+  (Session info: chrome=150.0.7871.181)
+Build info: version: &apos;4.34.0&apos;, revision: &apos;707dcb4246*&apos;
+System info: os.name: &apos;Windows 11&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;21.0.4&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [d80d2161e63b55c612440e6ed4431f04, findElement {using=xpath, value=(//input[@type=&apos;text&apos;])[1]}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 150.0.7871.181, chrome: {chromedriverVersion: 150.0.7871.124 (9261fd0a595..., userDataDir: C:\Users\AMOLMA~1\AppData\L...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:57128}, goog:processID: 40384, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:57128/devtoo..., se:cdpVersion: 150.0.7871.181, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d80d2161e63b55c612440e6ed4431f04
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:215)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:544)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:367)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:361)
+	at org.openqa.selenium.support.pagefactory.DefaultElementLocator.findElement(DefaultElementLocator.java:68)
+	at org.openqa.selenium.support.pagefactory.internal.LocatingElementHandler.invoke(LocatingElementHandler.java:38)
+	at jdk.proxy2/jdk.proxy2.$Proxy28.sendKeys(Unknown Source)
+	at com.my_store.pageobject.LoginPage.enterName(LoginPage.java:49)
+	at com.my_store.testcases.TC_signup_test.verifySignup(TC_signup_test.java:22)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 28 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m1">com.my_store.testcases.TC_signup_test#registerUser</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.Throwable: Method com.my_store.testcases.TC_signup_test.registerUser() on instance com.my_store.testcases.TC_signup_test@34cdeda2 depends on not successfully finished methods 
+[com.my_store.testcases.TC_signup_test.verifySignup() on instance com.my_store.testcases.TC_signup_test@34cdeda2]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 18 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m2">com.my_store.testcases.TC_signup_test#verifyLogin</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.Throwable: Method com.my_store.testcases.TC_signup_test.verifyLogin() on instance com.my_store.testcases.TC_signup_test@34cdeda2 depends on not successfully finished methods 
+[com.my_store.testcases.TC_signup_test.registerUser() on instance com.my_store.testcases.TC_signup_test@34cdeda2]
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+... Removed 18 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
 </body>
 </html>

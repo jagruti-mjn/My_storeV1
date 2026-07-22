@@ -9,6 +9,7 @@
           <include name="verifySignup"/>
           <include name="setup"/>
           <include name="tearDown"/>
+          <include name="verifyLogin"/>
         </methods>
       </class> <!-- com.my_store.testcases.TC_signup_test -->
     </classes>
