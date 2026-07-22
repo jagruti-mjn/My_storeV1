@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [MyStore Suite]">
+  <test thread-count="5" name="Signup and Registration Test(failed)">
+    <classes>
+      <class name="com.my_store.testcases.TC_signup_test">
+        <methods>
+          <include name="registerUser"/>
+          <include name="verifySignup"/>
+          <include name="setup"/>
+          <include name="tearDown"/>
+        </methods>
+      </class> <!-- com.my_store.testcases.TC_signup_test -->
+    </classes>
+  </test> <!-- Signup and Registration Test(failed) -->
+</suite> <!-- Failed suite [MyStore Suite] -->

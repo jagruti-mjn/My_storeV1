@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-07-22T19:34:22 IST" name="MyStore Suite" finished-at="2026-07-22T19:35:41 IST" duration-ms="79441">
+    <groups>
+    </groups>
+    <test started-at="2026-07-22T19:34:22 IST" name="Signup and Registration Test" finished-at="2026-07-22T19:35:41 IST" duration-ms="79441">
+      <class name="com.my_store.testcases.TC_signup_test">
+        <test-method is-config="true" signature="setup()[pri:0, instance:com.my_store.testcases.TC_signup_test@305a0c5f]" started-at="2026-07-22T19:34:22 IST" name="setup" finished-at="2026-07-22T19:34:29 IST" duration-ms="6886" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifySignup()[pri:1, instance:com.my_store.testcases.TC_signup_test@305a0c5f]" started-at="2026-07-22T19:34:29 IST" name="verifySignup" finished-at="2026-07-22T19:34:36 IST" duration-ms="7368" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifySignup -->
+        <test-method signature="registerUser()[pri:2, instance:com.my_store.testcases.TC_signup_test@305a0c5f]" started-at="2026-07-22T19:34:36 IST" name="registerUser" finished-at="2026-07-22T19:35:37 IST" depends-on-methods="com.my_store.testcases.TC_signup_test.verifySignup" duration-ms="61020" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- registerUser -->
+        <test-method signature="verifyLogin()[pri:3, instance:com.my_store.testcases.TC_signup_test@305a0c5f]" started-at="2026-07-22T19:35:37 IST" name="verifyLogin" finished-at="2026-07-22T19:35:40 IST" depends-on-methods="com.my_store.testcases.TC_signup_test.registerUser" duration-ms="2805" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.my_store.testcases.TC_signup_test@305a0c5f]" started-at="2026-07-22T19:35:40 IST" name="tearDown" finished-at="2026-07-22T19:35:41 IST" duration-ms="1259" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.my_store.testcases.TC_signup_test -->
+    </test> <!-- Signup and Registration Test -->
+  </suite> <!-- MyStore Suite -->
+</testng-results>

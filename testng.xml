@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<suite name="MyStore Suite">
+
+    <test name="Signup and Registration Test">
+
+        <classes>
+            <class name="com.my_store.testcases.TC_signup_test"/>
+        </classes>
+
+    </test>
+
+</suite>
