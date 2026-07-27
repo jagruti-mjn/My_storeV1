@@ -1,12 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
+<suite name="Suite">
 
-<suite name="MyStore Suite">
+    <listeners>
+        <listener class-name="com.my_store.utilities.ExtentListenerClass"/>
+    </listeners>
 
-    <test name="Signup and Registration Test">
+    <test name="Test" thread-count="5">
 
         <classes>
+
             <class name="com.my_store.testcases.TC_signup_test"/>
+            <class name="com.my_store.testcases.TC_excel_test"/>
         </classes>
 
     </test>
